@@ -1,0 +1,18 @@
+<!-- url_scanner.html -->
+{% extends "layout.html" %}
+
+{% block content %}
+<h3 class="mt-5 m-4 mb-2">URL Scanner</h3>
+<div class="m-auto">
+    <form method="post">
+        <input type="text" name="url" placeholder="Enter URL"  required class="rounded-5 p-1 pl-2 fw-bold">
+        <button type="submit"class="rounded-pill text-center py-2 btn btn-primary fw-bold">Scan</button>
+    </form>
+</div>
+{% if result %}
+    <h3 class="mt-5 m-4 mb-2">Result: '<i>{{ data }}</i>'</h3>
+    <div id="result" class="m-4">
+        <p class="fw-bold m-5 mt-1">{{result}}</p>
+    </div>
+{% endif %}
+{% endblock %}

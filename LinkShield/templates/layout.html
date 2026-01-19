@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>{{ title or "LinkShield"}}</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/bootstrap.min.css') }}">
+    <link rel="stylesheet" href="{{url_for('static', filename='css/style.css')}}">
+</head>
+
+<body>
+    <div id="head1">
+        <header id='header' class="navbar bg-primary align-items-center border" data-bs-theme="dark">
+            <h1 class="primary text-warning fw-bold px-2">LinkShield</h1>
+            <nav>
+                <button id="hemburger" class="navbar-toggler" type="button" onclick="toggle_nav()" style="height:100%;">
+                    <span class="navbar-toggler-icon" ></span>
+                </button>
+                <div id="nav_box">
+                    <ul class="nav justify-content-end fw-bold bg-primary">
+                        <li class="nav-item">
+                            <a class="nav-link text-light active" aria-current="page" href="/">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-light active" aria-current="page" href="/#our-tools">Our Tools</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-light" href="/awareness">Awareness Program</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-light" href="/#welcome">About</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-light" href="mailto:itsvenkatesh66@gmail.com">Contact</a>
+                        </li>
+                    </ul>
+                </div>
+            </nav>
+        </header>
+    </div>
+    <main>
+        {% block content %}{% endblock %}
+    </main>
+
+    <footer class="text-center border-top  py-2">
+        <p>&copy; 2025 LinkShield. Free to use for learning and training.</p>
+    </footer>
+    <script src="{{url_for('static',filename='js/bootstrap.bundle.min.js')}}"></script>
+    <script src="{{url_for('static',filename='js/script.js')}}"></script>
+</body>
+
+</html>

@@ -1,0 +1,47 @@
+[
+  {
+    "embed": "https://www.youtube.com/embed/lt3dUTByggs",
+    "title": "Cybersecurity Awareness Training – Texas DIR",
+    "desc": "An official training module on phishing, ransomware & basic defenses. Verified content on YouTube." 
+  },
+  {
+    "embed": "https://www.youtube.com/embed/E2xTAygId84",
+    "title": "It’s Cybersecurity Awareness Month! 🛡️",
+    "desc": "A CISA-produced PSA emphasizing the global campaign theme ‘Secure Our World’." 
+  },
+  {
+    "embed": "https://www.youtube.com/embed/LJ5hfjOEABs",
+    "title": "Intro to Cybersecurity Awareness (Texas DIR)",
+    "desc": "Phishing, ransomware, and core digital safety explained in plain terms."
+  },
+  {
+    "embed": "https://www.youtube.com/embed/CT5gmh9cxpk",
+    "title": "Cybersecurity Awareness Training 2025 (Cyber Squad)",
+    "desc": "Updated awareness training module from Cyber Squad series."
+  },
+  {
+    "embed": "https://www.youtube.com/embed/VIDEO_ID_SANS", 
+    "title": "Security Awareness – Essentials Playlist (SANS)",
+    "desc": "Expert foundational videos from SANS (embed first video manually)."
+  },
+  {
+    "embed": "https://www.youtube.com/embed/VIDEO_ID_NCSA",
+    "title": "Fun Cyber Security Awareness Training (NCSA)",
+    "desc": "Animated behavior-focused awareness videos by NCSA."
+  },
+  {
+    "embed": "https://www.youtube.com/embed/VIDEO_ID_CAM23",
+    "title": "CAM23 Webinar Series – Phishing & MFA",
+    "desc": "Recorded webinars from CISA’s Cybersecurity Awareness Month."
+  },
+  {
+    "embed": "https://www.youtube.com/embed/Yr0xPVFcf-Ur0",
+    "title": "What is Cyber Security? (LGA)",
+    "desc": "An animated explainer for non-technical audiences, outlining core cybersecurity concepts."
+  },
+  {
+    "embed": "https://www.youtube.com/embed/dGEdc8mVc5E",
+    "title": "Phishing, Vishing & SMiShing Explained",
+    "desc": "Security Quotient awareness video covering email, voice, and text phishing attacks."
+  }
+]

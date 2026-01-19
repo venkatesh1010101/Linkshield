@@ -1,0 +1,164 @@
+{% extends "layout.html" %}
+
+{% block content %}
+<div id="slides">
+    <div id="slides">
+        <div id="carouselExampleSlidesOnly" class="carousel slide" data-bs-ride="carousel">
+            <div class="carousel-inner m-auto slide_width">
+                <div class="carousel-item active">
+                    <div class="card my-4 border">
+                        <img src="{{url_for('static', filename='assets/img/phishing.211Z.png')}}"
+                            class="card-img-top" alt="...">
+                        <div class="card-body">
+                            <h5 class="card-title">Phishing Email Detector</h5>
+                            <a href="/phishing-detector" class="btn btn-primary">Try Now</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <div class="card my-4">
+                        <img src="{{url_for('static', filename='assets/img/passwords.371Z.png')}}" class="card-img-top"
+                            alt="...">
+                        <div class="card-body">
+                            <h5 class="card-title">Password Strength Tester</h5>
+                            <a href="/password-checker" class="btn btn-primary">Test Password</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <div class="card my-4">
+                        <img src="{{url_for('static', filename='assets/img/url_scan.283Z.png')}}" class="card-img-top"
+                            alt="...">
+                        <div class="card-body">
+                            <h5 class="card-title">URL Safety Checker</h5>
+                            <a href="/url-scanner" class="btn btn-primary">Check URL</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <div class="card my-4">
+                        <img src="{{url_for('static', filename='assets/img/educational.697Z.png')}}" class="card-img-top"
+                            alt="...">
+                        <div class="card-body">
+                            <h5 class="card-title">Awareness Hub</h5>
+                            <a href="/awareness" class="btn btn-primary">Learn More</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<div id="welcome" class="py-3">
+    <h2 class="border-bottom border-3 border-primary py-3">Welcome to LinkShield</h2>
+    <ul class="list-unstyled">
+        <li class="mb-5">
+            <div>
+                <h3 class="fw-bold text-primary">Introduction :</h3>
+                <p class="p-2">
+                    Welcome to <strong>LinkShield</strong>, a platform built with one mission in mind:
+                    helping people like you feel safe and confident in the digital world.
+                    Today, almost every part of our lives—from banking to social interactions—
+                    happens online. While this makes life easier, it also opens the door to risks
+                    such as identity theft, phishing attacks, and data leaks.
+                    <br><br>
+                    We believe cybersecurity should not be something complicated or reserved for experts.
+                    Everyone deserves to understand how to protect their information and stay secure,
+                    whether they are students, professionals, or simply someone who loves using the internet.
+                    Our platform is designed to guide you step by step, using easy language and
+                    practical tools that help turn online safety into a habit rather than a burden.
+                </p>
+            </div>
+        </li>
+
+        <li class="mb-5">
+            <div>
+                <h3 class="fw-bold text-primary">Features :</h3>
+                <p class="p-2">
+                    At LinkShield, we’ve packed everything you need to become safer online in one place:
+                </p>
+                <ul class="ps-4">
+                    <li>✔ Interactive tools to check if your passwords are strong enough.</li>
+                    <li>✔ Phishing detectors that help you avoid fake emails and harmful links.</li>
+                    <li>✔ Easy-to-follow guides that show how to secure social media and emails.</li>
+                    <li>✔ Latest cyber safety news explained without technical jargon.</li>
+                    <li>✔ Tips that even beginners can follow without feeling overwhelmed.</li>
+                </ul>
+            </div>
+        </li>
+
+        <li class="mb-5">
+            <div>
+                <h3 class="fw-bold text-primary">Our Vision :</h3>
+                <p class="p-3">
+                    We imagine a world where people no longer fear using the internet.
+                    A world where your personal data is as safe online as it is in your own home,
+                    where children, parents, and businesses all share a culture of trust,
+                    privacy, and responsible digital behavior.
+                    <br><br>
+                    Through education, awareness, and powerful yet simple tools,
+                    LinkShield aims to build a global community that believes
+                    cybersecurity isn’t just about technology—it’s about people helping people.
+                </p>
+            </div>
+        </li>
+
+        <li class="mb-5">
+            <div>
+                <h3 class="fw-bold text-primary">Try Our Tools :</h3>
+                <p class="p-3">
+                    The best way to learn is by doing. That’s why LinkShield offers
+                    free, easy-to-use tools that let you take control of your own safety:
+                    test your passwords, check suspicious URLs, and even try our quizzes
+                    to see how much you know about staying secure.
+                    <br><br>
+                    These aren’t just random utilities—they are your personal safety assistants,
+                    built to save you time, keep you informed, and make online protection
+                    something you actually enjoy doing. Explore them, share them with friends,
+                    and let’s make the internet a safer place together.
+                </p>
+            </div>
+        </li>
+    </ul>
+</div>
+<div id="our-tools" class="py-3">
+    <h2 class="border-bottom border-3 border-primary  p-1">Our Tools : </h2>
+    <div id="tools" class="row align-items-center justify-content-evenly">
+        <div class="card my-4" style="width: 18rem;">
+            <img src="{{url_for('static', filename='assets/img/phishing.211Z.png')}}" class="card-img-top"
+                alt="...">
+            <div class="card-body">
+                <h5 class="card-title">Phishing Email Detector</h5>
+                <p class="card-text"></p>Quickly check suspicious emails and detect phishing attempts before they harm
+                you.</p>
+                <a href="/phishing-detector" class="btn btn-primary">Try Now</a>
+            </div>
+        </div>
+        <div class="card my-4" style="width: 18rem;">
+            <img src="{{url_for('static', filename='assets/img/passwords.371Z.png')}}" class="card-img-top" alt="...">
+            <div class="card-body">
+                <h5 class="card-title">Password Strength Tester</h5>
+                <p class="card-text">See how strong your password is and get tips to make it stronger.</p>
+                <a href="/password-checker" class="btn btn-primary">Test Password</a>
+            </div>
+        </div>
+        <div class="card my-4" style="width: 18rem;">
+            <img src="{{url_for('static', filename='assets/img/url_scan.283Z.png')}}" class="card-img-top" alt="...">
+            <div class="card-body">
+                <h5 class="card-title">URL Safety Checker</h5>
+                <p class="card-text"> Analyze any website link to find out if it’s safe or malicious or not.</p>
+                <a href="/url-scanner" class="btn btn-primary">Check URL</a>
+            </div>
+        </div>
+        <div class="card my-4" style="width: 18rem;">
+            <img src="{{url_for('static', filename='assets/img/educational.697Z.png')}}" class="card-img-top" alt="...">
+            <div class="card-body">
+                <h5 class="card-title">Awareness Hub</h5>
+                <p class="card-text"> Learn essential cybersecurity tips and stay informed about online threats.</p>
+                <a href="/awareness" class="btn btn-primary">Learn More</a>
+            </div>
+        </div>
+    </div>
+</div>
+
+{% endblock %}

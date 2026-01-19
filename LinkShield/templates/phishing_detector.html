@@ -1,0 +1,27 @@
+{% extends "layout.html" %}
+
+{% block title %}Phishing Email Detector{% endblock %}
+
+{% block content %}
+<h3 class="mt-5 m-4 mb-2">Phishing Email Detector</h3>
+<form method="post">
+    <textarea name="email_content" rows="8" cols="60" required placeholder="Paste email content here..."
+        class="rounded-5 p-3 w-100 fw-bold">
+    </textarea><br><br>
+    <button type="submit" class="rounded-pill px-5 py-2 w-100 btn btn-primary fw-bold">Analyze</button>
+</form>
+
+{% if result %}
+<h4  class="mt-5 m-4 mb-2">Analysis Result:</h4>
+{% if result.is_phishing %}
+<p style="color: red;  margin-left:3rem;">⚠️ Warning: This email may be a phishing attempt!</p>
+<ul style="margin-left:3rem;">
+    {% for flag in result.flags %}
+    <li class="fw-bold p-2">{{ flag }}</li>
+    {% endfor %}
+</ul>
+{% else %}
+<p style="color: green; margin-left:3rem;">✅ No major phishing patterns detected.</p>
+{% endif %}
+{% endif %}
+{% endblock %}
